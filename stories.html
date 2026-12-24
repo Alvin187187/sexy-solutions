@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffdfeb" />
+    <title>Real Stories — Sexy Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=8" />
+    <script src="store.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="stories">
+    <a class="skip" href="#main">Skip to stories</a>
+    <div id="announcement-slot"></div>
+
+    <header class="island-header-wrap">
+      <div class="island-bar">
+        <a class="brand-logo" href="index.html" aria-label="Sexy Solutions home">
+          <img src="assets/logo-berry.png" alt="Sexy Solutions" height="40" />
+        </a>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="index.html#offer">The Duo</a>
+          <a href="routine.html">Routine</a>
+          <a href="stories.html" aria-current="page">Stories</a>
+          <a href="blogs.html">Blogs</a>
+          <a class="button button-dark sm nav-mobile-cta" href="https://www.unicity.com/phl/en" target="_blank" rel="noopener noreferrer">Shop the 30-Day Duo</a>
+        </nav>
+        <div class="header-tools">
+          <button class="country-chip" type="button" data-open-country data-country-pill>PH (₱)</button>
+          <a class="button button-dark sm" href="https://www.unicity.com/phl/en" target="_blank" rel="noopener noreferrer">Order Now</a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="inner-hero">
+      <div class="container">
+        <h1>Real stories. <span class="accent-tone">Real change.</span></h1>
+        <p>Notes from women across our community who made room for calmer mornings and steadier days.</p>
+      </div>
+    </section>
+
+    <main id="main">
+      <section class="section-pad">
+        <div class="container">
+          <div class="flavor-switcher" id="stories-filters" role="group" aria-label="Filter stories by focus" style="margin-bottom:32px;"></div>
+          <div class="stories-editorial-list" id="stories-full-grid"></div>
+        </div>
+      </section>
+
+      <section id="share" class="section-pad surface-blush section-border-top" aria-labelledby="share-story-heading">
+        <div class="container" style="max-width:740px;">
+          <div class="card-panel">
+            <h2 id="share-story-heading" style="font-size:clamp(28px,3.6vw,38px); margin-bottom:10px;">Share your ritual</h2>
+            <p style="margin-bottom:24px; color:var(--ink-muted);">Tell us how the Feel Great Duo fits into your day. Selected community stories are featured here each month.</p>
+
+            <form class="form-stack" id="share-story-form">
+              <div class="two-col">
+                <div class="field-group">
+                  <label for="st-name">First name</label>
+                  <input class="field-input" id="st-name" type="text" placeholder="Sophia" required />
+                </div>
+                <div class="field-group">
+                  <label for="st-location">City / Region</label>
+                  <input class="field-input" id="st-location" type="text" placeholder="Manila, PH" />
+                </div>
+              </div>
+              <div class="two-col">
+                <div class="field-group">
+                  <label for="st-tag">What changed most?</label>
+                  <select class="field-select" id="st-tag">
+                    <option value="Morning Energy">Morning Energy</option>
+                    <option value="Daily Balance">Daily Balance</option>
+                    <option value="Light & Steady">Light &amp; Steady</option>
+                    <option value="Active Days">Active Days</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label for="st-routine">Your favourite mix</label>
+                  <input class="field-input" id="st-routine" type="text" placeholder="Warm Yerba Mate + Mixed Berry before lunch" />
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="st-quote">Your story</label>
+                <textarea class="field-textarea" id="st-quote" placeholder="Share a few honest sentences about your routine..." required></textarea>
+              </div>
+              <div>
+                <button class="button button-dark" type="submit">Submit your story</button>
+              </div>
+              <div class="form-status" id="share-story-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="footer-logo" href="index.html" aria-label="Sexy Solutions">
+              <img src="assets/logo-white.png" alt="Sexy Solutions" height="60" />
+            </a>
+            <p class="footer-desc">Small daily rituals shared by Cristalle Belo and Sexy Solutions.</p>
+          </div>
+          <div class="footer-col">
+            <h3>Shop &amp; Routine</h3>
+            <ul class="footer-links">
+              <li><a href="https://www.unicity.com/phl/en" target="_blank" rel="noopener noreferrer">Order the 30-Day Duo</a></li>
+              <li><a href="routine.html">Daily Routine Guide</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Community</h3>
+            <ul class="footer-links">
+              <li><a href="stories.html">Real Stories</a></li>
+              <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Concierge</h3>
+            <ul class="footer-links">
+              <li><button type="button" data-open-country>Select Country / Currency</button></li>
+              <li><a href="index.html">Home</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> Sexy Solutions. All rights reserved.</span>
+          <span>Small rituals. Fuller days.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
