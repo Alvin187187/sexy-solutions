@@ -1,4 +1,4 @@
-/* Sexy Solutions — Floating Island, Cinematic Depth, Dual Video & Blogs Controller */
+/* Sexy Solutions - Floating Island, Cinematic Depth, Dual Video & Blogs Controller */
 (function () {
   const S = window.SexySolutionsStore;
 
@@ -8,7 +8,7 @@
     play: `<svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" style="width:24px;height:24px;"><polygon points="8 5 19 12 8 19 8 5" fill="currentColor" stroke="none"/></svg>`
   };
 
-  const ORDER_URL = "https://www.unicity.com/phl/en";
+  const ORDER_URL = "https://ufeelgreat.com/c/cristallebelo";
 
   const VIDEOS = {
     vid1: {
@@ -184,7 +184,7 @@
       el.textContent = pricing.discountLabel;
     });
     document.querySelectorAll("[data-shipping-note]").forEach((el) => {
-      el.textContent = `${pricing.country} — ${pricing.shipping} (${pricing.eta})`;
+      el.textContent = `${pricing.country} - ${pricing.shipping} (${pricing.eta})`;
     });
   }
 
@@ -330,7 +330,7 @@
     }
     if (offerSummary) offerSummary.textContent = cfg.offerSummary;
 
-    // Interactive Flavour Spotlight (Crisp Full-Frame Studio Photography — Zero Floating Arms!)
+    // Interactive Flavour Spotlight (Crisp Full-Frame Studio Photography - Zero Floating Arms!)
     const FLAVORS = {
       berry: {
         heading: `Meet your <span class="accent-tone">berry moment.</span>`,
@@ -340,7 +340,7 @@
       },
       classic: {
         heading: `Keep it crisp with <span class="accent-tone">Classic Citrus.</span>`,
-        copy: "Our original Special Fiber Matrix brings a clean, light citrus taste before lunch or dinner — effortless to shake up in seconds.",
+        copy: "Our original Special Fiber Matrix brings a clean, light citrus taste before lunch or dinner - effortless to shake up in seconds.",
         image: "assets/studio-classic-citrus.jpg",
         alt: "Chilled Classic Citrus Special Fiber Matrix in a clear glass bottle with fresh lemon and orange slices"
       }
@@ -377,7 +377,7 @@
       storyGrid.innerHTML = stories
         .map(
           (st) => `<button class="portrait-story" type="button" data-story-id="${S.escapeHtml(st.id)}">
-            <img src="${S.escapeHtml(st.image)}" alt="${S.escapeHtml(st.name)} — ${S.escapeHtml(st.subtitle)}" loading="lazy" width="896" height="1152">
+            <img src="${S.escapeHtml(st.image)}" alt="${S.escapeHtml(st.name)} - ${S.escapeHtml(st.subtitle)}" loading="lazy" width="896" height="1152">
             <div class="portrait-story-meta">
               <span class="portrait-story-name">${S.escapeHtml(st.name)}</span>
               <span class="portrait-story-sub">${S.escapeHtml(st.subtitle)} · ${S.escapeHtml(st.location)}</span>
@@ -560,21 +560,21 @@
         <div class="timeline-item">
           <div class="timeline-time">${fmt12(mateTime)}</div>
           <div>
-            <strong>Step 1 — Morning Yerba Mate</strong>
+            <strong>Step 1 - Morning Yerba Mate</strong>
             <p>Mix 1 sachet of Lemon Ginger Yerba Mate with warm or chilled water 15 minutes after waking. Sip slowly before opening messages.</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">${fmt12(fiberTime)}</div>
           <div>
-            <strong>Step 2 — Pre-Meal Special Fiber Matrix</strong>
+            <strong>Step 2 - Pre-Meal Special Fiber Matrix</strong>
             <p>Shake 1 sachet (Mixed Berry or Classic Citrus) in 250–300 ml cold water 10–15 minutes before your first main meal and enjoy right away.</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">${fmt12(dinnerFiber)}</div>
           <div>
-            <strong>Optional Second Pause — Before Dinner</strong>
+            <strong>Optional Second Pause - Before Dinner</strong>
             <p>On fuller dinner evenings, mix your second sachet 10–15 minutes before sitting down to eat.</p>
           </div>
         </div>
@@ -710,7 +710,7 @@
       if (article) {
         archiveView.hidden = true;
         readerView.hidden = false;
-        document.title = `${article.title} — Sexy Solutions Blogs`;
+        document.title = `${article.title} - Sexy Solutions Blogs`;
         const others = S.getPublishedArticles().filter((a) => a.slug !== article.slug).slice(0, 3);
         readerView.innerHTML = `
           <div class="container section-pad">

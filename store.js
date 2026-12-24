@@ -1,9 +1,9 @@
-/* Sexy Solutions — Shared Client-Side CMS, Commerce & Community Store */
+/* Sexy Solutions - Shared Client-Side CMS, Commerce & Community Store */
 (function () {
   const KEYS = {
-    settings: "ss_settings_v4",
-    articles: "ss_blogs_v4",
-    stories: "ss_stories_v4",
+    settings: "ss_settings_v5",
+    articles: "ss_blogs_v5",
+    stories: "ss_stories_v5",
     orders: "ss_orders_v4",
     subscribers: "ss_subscribers_v4",
     country: "ss_country_v4",
@@ -38,11 +38,11 @@
     announcementText: "New flavour: Special Fiber Matrix Mixed Berry is now included in the 30-Day Feel Great Duo.",
     heroLineTop: "Small rituals for",
     heroLineBottom: "fuller, steadier days.",
-    heroTagline: "Two daily essentials shared by Cristalle Belo — Yerba Mate for a clean morning lift and Special Fiber Matrix before your main meal.",
+    heroTagline: "Two daily essentials shared by Cristalle Belo - Yerba Mate for a clean morning lift and Special Fiber Matrix before your main meal.",
     heroEmphasis: "Not doing more. Just feeling better.",
     offerTitleTop: "I’m sharing this",
     offerTitleEm: "with you.",
-    offerSummary: "Available in 50 countries all over the world. A 30-day Feel Great Duo pairing Lemon Ginger Yerba Mate with Special Fiber Matrix — no strict diets, no complicated routines.",
+    offerSummary: "Available in 50 countries all over the world. A 30-day Feel Great Duo pairing Lemon Ginger Yerba Mate with Special Fiber Matrix - no strict diets, no complicated routines.",
     discountLabel: "20% off",
     phOldPrice: 11870,
     phPrice: 9490,
@@ -62,7 +62,7 @@
       status: "published",
       body: `<p>Before the inbox opens and the day asks for ten decisions at once, there is usually a five-minute window that nobody else has claimed yet. Most of us hand it straight to a phone screen.</p>
 <h2>Start with warmth, not urgency</h2>
-<p>Cristalle’s morning mix starts simple: warm water, Lemon Ginger Yerba Mate, and a quiet seat away from notifications. The goal is not an elaborate wellness performance — it is a clean, steady lift that feels lighter than a jittery third coffee.</p>
+<p>Cristalle’s morning mix starts simple: warm water, Lemon Ginger Yerba Mate, and a quiet seat away from notifications. The goal is not an elaborate wellness performance - it is a clean, steady lift that feels lighter than a jittery third coffee.</p>
 <ul>
 <li>Keep one favourite glass or mug dedicated to your morning mix so there is zero friction.</li>
 <li>Take the first three sips before checking messages.</li>
@@ -80,7 +80,7 @@
       date: "2026-11-10",
       image: "assets/cristalle-story.jpg",
       status: "published",
-      body: `<p>Every schedule has seasons — school runs, back-to-back meetings, travel weeks, and slow Sundays. Routines break when they demand perfection from an imperfect week.</p>
+      body: `<p>Every schedule has seasons - school runs, back-to-back meetings, travel weeks, and slow Sundays. Routines break when they demand perfection from an imperfect week.</p>
 <h2>Anchor to moments that already happen</h2>
 <p>Instead of setting five alarms, attach each half of the Feel Great Duo to anchors that never disappear: waking up and sitting down for your main meal.</p>
 <ul>
@@ -99,10 +99,10 @@
       date: "2026-10-28",
       image: "assets/studio-fiber-ritual.jpg",
       status: "published",
-      body: `<p>Feeling good is rarely loud. You notice it in the small, ordinary stretches of an afternoon — staying clear-headed through a late meeting, having energy left for dinner with family, and feeling comfortable in your own pace.</p>
+      body: `<p>Feeling good is rarely loud. You notice it in the small, ordinary stretches of an afternoon - staying clear-headed through a late meeting, having energy left for dinner with family, and feeling comfortable in your own pace.</p>
 <h2>Why simple beats complicated</h2>
 <p>When a routine only asks for two thoughtful moments a day, you spend less mental energy tracking rules and more energy actually living the day you planned.</p>
-<blockquote>“Because when you feel light, energized, and confident, you don’t just survive your day — you own it.”</blockquote>`
+<blockquote>“Because when you feel light, energized, and confident, you don’t just survive your day - you own it.”</blockquote>`
     },
     {
       slug: "inside-the-mixed-berry-moment",
@@ -143,7 +143,7 @@
       tag: "Daily Balance",
       location: "Makati, PH",
       image: "assets/jems.jpg",
-      quote: "What kept me consistent wasn’t willpower — it was how simple the two steps are. Two sachets in my work bag and I never feel overwhelmed.",
+      quote: "What kept me consistent wasn’t willpower - it was how simple the two steps are. Two sachets in my work bag and I never feel overwhelmed.",
       routine: "Cold Yerba Mate on the commute + Fiber Matrix before lunch",
       status: "published"
     },

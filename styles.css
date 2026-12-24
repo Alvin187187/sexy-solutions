@@ -169,7 +169,7 @@ summary:focus-visible {
   padding-inline: var(--page-pad);
 }
 
-/* Crisp Editorial SVG Icons (1.6px refined stroke — clearly visible & elegant) */
+/* Crisp Editorial SVG Icons (1.6px refined stroke - clearly visible & elegant) */
 .icon-svg {
   width: 18px;
   height: 18px;
@@ -1094,7 +1094,7 @@ h2 {
   margin-bottom: 28px;
 }
 
-/* Anchored flush to bottom-right edge — ZERO box, ZERO chopped wrist! */
+/* Anchored flush to bottom-right edge - ZERO box, ZERO chopped wrist! */
 .berry-cutout-anchor {
   margin: 0;
   align-self: end;
@@ -1126,7 +1126,7 @@ h2 {
 }
 
 /* --------------------------------------------------------------------------
- * REAL STORIES EDITORIAL PORTRAIT GALLERY (Anti-Slop — No Generic White SaaS Cards!)
+ * REAL STORIES EDITORIAL PORTRAIT GALLERY (Anti-Slop - No Generic White SaaS Cards!)
  * -------------------------------------------------------------------------- */
 .stories-band {
   background: var(--berry);

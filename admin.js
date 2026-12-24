@@ -1,4 +1,4 @@
-/* Sexy Solutions — Admin Studio Controller */
+/* Sexy Solutions - Admin Studio Controller */
 (function () {
   const S = window.SexySolutionsStore;
   const PASS = "sexysolutions";
@@ -146,7 +146,7 @@
      * ------------------------------------------------------------------------ */
     function renderOrders() {
       titleEl.textContent = "Orders & reservations";
-      subEl.textContent = "Orders redirect directly to unicity.com/phl/en. Manage archived or manual records here.";
+      subEl.textContent = "Orders redirect directly to ufeelgreat.com/c/cristallebelo. Manage archived or manual records here.";
 
       const all = S.getOrders();
       const list = state.orderFilter === "all" ? all : all.filter((o) => o.status === state.orderFilter);
@@ -198,7 +198,7 @@
                               <div>${S.escapeHtml(o.bundle)}</div>
                               <div style="font-size:12.5px; color:var(--ink-muted);">${S.escapeHtml(o.flavor)} × ${
                             o.quantity
-                          }${o.notes ? " — " + S.escapeHtml(o.notes) : ""}</div>
+                          }${o.notes ? " - " + S.escapeHtml(o.notes) : ""}</div>
                             </td>
                             <td class="tabular"><strong>${S.formatMoney(o.currency, o.total)}</strong></td>
                             <td>
